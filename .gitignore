@@ -21,3 +21,8 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# keys stay on the machine that runs the site
+.env
+.env.*
+!.env.example
