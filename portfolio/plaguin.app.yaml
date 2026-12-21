@@ -1,0 +1,6 @@
+id: portfolio
+name: Portfolio
+description: ""
+depends_on: []
+# icon: apps          # An SDK icon name for the sidebar
+# sdk: ">=1.0.0 <2.0.0" # The SDK versions this app works with; leave out to allow any
