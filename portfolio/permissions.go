@@ -6,9 +6,9 @@ var contentResources = []string{"portfolio.roles", "portfolio.role_projects", "p
 	"portfolio.cards", "portfolio.skill_groups", "portfolio.certificates", "portfolio.profile"}
 
 // defaultGrants gives each role its permissions when the app is installed: managers edit the
-// content, members read it.
+// content, read messages and change the photo; members read the content.
 var defaultGrants = map[string][]string{
-	"manager": grantsOn(contentResources, "create", "read", "update", "delete"),
+	"manager": append(grantsOn(contentResources, "create", "read", "update", "delete"), messagingManagerGrants...),
 	"member":  grantsOn(contentResources, "read"),
 }
 

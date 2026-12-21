@@ -4,6 +4,7 @@ package portfolio
 
 import (
 	"embed"
+	"slices"
 
 	"github.com/chaanto/e-profile/portfolio/demo"
 	"github.com/chaanto/e-profile/portfolio/resources"
@@ -30,10 +31,14 @@ func init() {
 	core.RegisterApp(core.App{
 		Specification: specification,
 		DefaultGrants: defaultGrants,
+		Permissions:   messagingPermissions,
+		Sensitive:     messagingSensitive,
+		Settings:      messagingSettings,
 		Migrations:    migrations,
-		Resources: []core.AnyResource{resources.Roles, resources.RoleProjects, resources.Events, resources.Cards,
-			resources.SkillGroups, resources.Certificates, resources.Profiles},
-		Rules: rules.All,
-		Demo:  func(d *core.Demo) error { return demo.Load(d) },
+		Resources: slices.Concat([]core.AnyResource{resources.Roles, resources.RoleProjects, resources.Events, resources.Cards,
+			resources.SkillGroups, resources.Certificates, resources.Profiles}, messagingResources),
+		Routes: messagingRoutes,
+		Rules:  slices.Concat(rules.All, messagingRules),
+		Demo:   func(d *core.Demo) error { return demo.Load(d) },
 	})
 }

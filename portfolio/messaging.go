@@ -39,14 +39,13 @@ var messagingPermissions = []string{sendMessagesPermission, readInboxPermission,
 // messagingSensitive keeps guests' names, emails and texts away from every frontend key.
 var messagingSensitive = []string{readMessagesPermission}
 
-// messagingGrants lets managers read messages and change the photo. Admins hold every permission.
-var messagingGrants = map[string][]string{
-	"manager": {readMessagesPermission, readPhotoPermission, updatePhotoPermission},
-}
+// messagingManagerGrants lets managers read messages and change the photo. Admins hold every
+// permission.
+var messagingManagerGrants = []string{readMessagesPermission, readPhotoPermission, updatePhotoPermission}
 
 // messagingSettings is where messages are emailed. Unset, the contact form refuses to send.
 var messagingSettings = []core.Setting{{Key: routes.OwnerEmailSetting, Label: "Owner's email", Type: "string",
-	Placeholder: "charlie@example.com", Description: "Each message from the site's contact form is emailed here."}}
+	Placeholder: "you@example.com", Description: "Each message from the site's contact form is emailed here."}}
 
 // messagingRules keeps messages read-only for staff.
 var messagingRules = []core.Rule{resources.Messages.Check(refuseMessageEdits)}
