@@ -271,3 +271,31 @@ export const profile = defineResource<Profile, ProfileInput>({
     self_pr_ja: { type: "list", label: "Self-PR (Japanese)", writable: true, elem: "object" },
   },
 });
+
+export interface Message {
+  id: string;
+  created_at: string;
+  updated_at: string;
+  name: string;
+  email: string;
+  text: string;
+  network_address: string;
+}
+
+export type MessageInput = Record<string, never>;
+
+export const messages = defineResource<Message, MessageInput>({
+  name: "portfolio.messages",
+  path: "/portfolio/messages",
+  permissions: { create: "portfolio.messages.create", read: "portfolio.messages.read", update: "portfolio.messages.update", delete: "portfolio.messages.delete" },
+  archivable: false,
+  fields: {
+    id: { type: "id" },
+    created_at: { type: "datetime" },
+    updated_at: { type: "datetime" },
+    name: { type: "text" },
+    email: { type: "text" },
+    text: { type: "text", label: "Message" },
+    network_address: { type: "text", label: "Network address" },
+  },
+});

@@ -1,10 +1,18 @@
-import { ResourcePage } from '@plaguin/sdk';
-import { roles } from '../api.generated';
+import { roles, type Role } from '../api.generated';
+import { listField, ResourceWithLists } from '../forms/ResourceWithLists';
+import { plainText } from '../listText';
 import { SECTIONS } from '../sections';
+
+const LISTS = [
+  listField<Role, string>('stack', plainText),
+  listField<Role, string>('highlights_en', plainText),
+  listField<Role, string>('highlights_ja', plainText),
+  listField<Role, string>('cv_bullets_en', plainText),
+];
 
 export function RolesList() {
   return (
-    <ResourcePage
+    <ResourceWithLists
       resource={roles}
       title="Portfolio"
       tabs={SECTIONS}
@@ -13,6 +21,7 @@ export function RolesList() {
       searchPlaceholder="Search company or title"
       defaults={{ visible: true }}
       allowDelete
+      lists={LISTS}
       columns={[
         { key: 'start_month', label: 'Start', sortable: true },
         { key: 'title_en', label: 'Title', sortable: true, render: r => <strong>{r.title_en}</strong> },

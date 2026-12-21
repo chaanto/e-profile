@@ -18,7 +18,15 @@ export function CardsList() {
         { key: 'position', label: 'Position', sortable: true, numeric: true },
         { key: 'title_en', label: 'Title', render: c => <strong>{c.title_en}</strong> },
       ]}
-      form={['section', 'position', 'icon', 'title_en', 'title_ja', { name: 'text_en', type: 'textarea' }, { name: 'text_ja', type: 'textarea' }]}
+      form={[
+        'section',
+        'position',
+        'icon',
+        'title_en',
+        'title_ja',
+        { name: 'text_en', type: 'textarea' },
+        { name: 'text_ja', type: 'textarea' },
+      ]}
     />
   );
 }

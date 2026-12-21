@@ -9,4 +9,5 @@ export const SECTIONS: TabLink[] = [
   { to: '/portfolio/skills', label: 'Skills' },
   { to: '/portfolio/certificates', label: 'Certificates' },
   { to: '/portfolio/profile', label: 'Profile' },
+  { to: '/portfolio/messages', label: 'Messages' },
 ];
