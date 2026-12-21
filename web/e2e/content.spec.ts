@@ -127,7 +127,7 @@ test('a CV bullet changed in the backoffice is in the next download', async ({ r
   expect(cv.text).toContain('Built the charger reports page');
 });
 
-test('the uploaded photo replaces the placeholder on the page', async ({ page, stack }) => {
+test('the uploaded photo replaces the placeholder on the page and in the CV', async ({ page, request, stack }) => {
   // Given the placeholder, until Charlie uploads a photo
   await page.goto('/');
   await expect(page.getByAltText('Illustrated avatar, a placeholder for a photo')).toBeVisible();
@@ -135,11 +135,13 @@ test('the uploaded photo replaces the placeholder on the page', async ({ page, s
   photo.append('file', new Blob([new Uint8Array(await page.screenshot({ type: 'jpeg' }))], { type: 'image/jpeg' }), 'charlie.jpg');
   await stack.admin.send('POST', '/portfolio/photo', photo);
 
-  // When a guest opens the page
+  // When a guest opens the page and downloads the English CV
   await page.goto('/');
+  const cv = await (await request.get('/cv/en.pdf')).body();
 
-  // Then the photo shows
+  // Then both show the photo. The placeholder is a drawing, so a picture in the PDF is the photo.
   await expect(page.getByAltText('Charlie Aprilianto')).toBeVisible();
+  expect(execFileSync('pdfimages', ['-list', '-'], { input: cv, encoding: 'utf8' })).toMatch(/\bimage\b.*\bjpeg\b/);
 });
 
 test("the site's key reaches no browser", async ({ page, stack }) => {
