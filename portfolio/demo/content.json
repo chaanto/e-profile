@@ -1,0 +1,1113 @@
+{
+  "roles": [
+    {
+      "company_en": "Terra Charge",
+      "company_ja": "Terra Charge",
+      "title_en": "Software Engineer",
+      "title_ja": "ソフトウェアエンジニア",
+      "official_en": "",
+      "official_ja": "",
+      "place_en": "Tokyo, Japan",
+      "place_ja": "東京",
+      "mode": "hybrid",
+      "start_month": "2026-05",
+      "end_month": "",
+      "visible": true,
+      "logo": "terra",
+      "stack": [
+        "python",
+        "fastapi",
+        "go",
+        "dynamo",
+        "postgres",
+        "aws",
+        "svelte"
+      ],
+      "highlights_en": [
+        "Building backend APIs for the EV charging app",
+        "Building payment gateway integrations for EV chargers across various protocols, in Python and Go",
+        "Integrated GMO Payment Gateway for card payments and elepay for QR payments",
+        "Built card-touch charging with e-Mobility Power for chargers on different protocols",
+        "Added per-kWh pricing for pay-per-use charging, with backward compatibility for older app versions",
+        "Built an operations dashboard for monitoring and managing chargers",
+        "Investigating production issues and writing RCA and release reports"
+      ],
+      "highlights_ja": [
+        "EV充電アプリのバックエンドAPIを開発",
+        "さまざまなプロトコルの充電器に向けた決済ゲートウェイ連携を、PythonとGoで開発",
+        "カード決済にGMOペイメントゲートウェイ、QR決済にelepayを導入",
+        "プロトコルの異なる充電器で、e-Mobility Powerの充電カードによるカードタッチ充電を構築",
+        "都度利用の充電にkWh単位の料金体系を追加し、旧バージョンのアプリとの後方互換性を維持",
+        "充電器の監視と管理のための運用ダッシュボードを構築",
+        "本番障害を調査し、RCA（根本原因分析）レポートやリリースレポートを作成"
+      ],
+      "cv_bullets_en": [
+        "Designed and built backend APIs for the EV charging app in Python (FastAPI), owning each from the API contract to implementation and tests",
+        "Integrated GMO Payment Gateway for cards and elepay for QR payments in Python and Go, so drivers can pay at chargers running different protocols",
+        "Built card-touch charging with e-Mobility Power cards across charger protocols",
+        "Introduced per-kWh pricing for pay-per-use charging while keeping older app versions working",
+        "Built and maintain an operations dashboard for a network of about 100,000 chargers across Japan",
+        "Investigated production incidents and wrote root-cause analysis (RCA) and release reports"
+      ],
+      "cv_summary_ja": "EV充電サービスのAPI、決済連携、運用ダッシュボードを開発",
+      "business_ja": "EV充電インフラ事業",
+      "projects": [
+        {
+          "from_month": "2026-05",
+          "to_month": "",
+          "title": "EV充電サービスのバックエンド開発",
+          "items": [
+            "EV充電アプリのバックエンドAPIを、設計とAPI仕様の策定から実装、テストまで担当",
+            "通信プロトコルの異なる充電器に向けて、カード決済（GMOペイメントゲートウェイ）とQR決済（elepay）をPythonとGoで連携",
+            "e-Mobility Powerの充電カードによるカードタッチ充電を構築",
+            "都度利用の充電にkWh単位の料金体系を導入し、旧バージョンのアプリとの後方互換性を維持",
+            "全国約10万台の充電器を監視・管理する運用ダッシュボードを構築・保守",
+            "本番障害を調査し、RCA（根本原因分析）レポートとリリースレポートを作成"
+          ],
+          "phases": "設計 実装 試験 運用",
+          "environment": "Python (FastAPI)、Go、DynamoDB、PostgreSQL、AWS、Svelte",
+          "member_role": "ソフトウェアエンジニア"
+        }
+      ]
+    },
+    {
+      "company_en": "DX Vision",
+      "company_ja": "株式会社DXビジョン",
+      "title_en": "Freelance Full-stack Engineer",
+      "title_ja": "フリーランス フルスタックエンジニア",
+      "official_en": "",
+      "official_ja": "",
+      "place_en": "Yokohama, Japan",
+      "place_ja": "横浜",
+      "mode": "remote",
+      "start_month": "2026-08",
+      "end_month": "",
+      "visible": true,
+      "logo": "dxv",
+      "stack": [
+        "python",
+        "fastapi",
+        "postgres",
+        "react",
+        "ts",
+        "playwright",
+        "aws",
+        "docker"
+      ],
+      "highlights_en": [
+        "Building a dashboard where road office staff check street trees flagged by AI",
+        "Designing the system from the client's requirement documents",
+        "Handling the whole stack, from database to screens, plus tests and AWS deployment"
+      ],
+      "highlights_ja": [
+        "AIが検出した街路樹を道路管理事務所の職員が確認するダッシュボードを開発",
+        "顧客の要件定義書をもとにシステムを設計",
+        "データベースから画面まで、テストとAWSへのデプロイも含めて担当"
+      ],
+      "cv_bullets_en": [
+        "Building a dashboard where road office staff review street trees flagged by AI",
+        "Designed the system from the client's requirement documents",
+        "Delivering it end to end: PostgreSQL schema, FastAPI backend, React and TypeScript screens, Playwright tests and AWS deployment"
+      ],
+      "cv_summary_ja": "フリーランスとして、道路事務所向けの街路樹管理ダッシュボードを開発",
+      "business_ja": "",
+      "projects": [
+        {
+          "from_month": "2026-08",
+          "to_month": "",
+          "title": "道路事務所向け 街路樹管理ダッシュボードの開発",
+          "items": [
+            "AIが検出した街路樹を、道路事務所の職員が確認するダッシュボードを開発",
+            "顧客の要件定義書をもとにシステムを設計",
+            "データベースから画面、テスト、AWSへのデプロイまでを担当"
+          ],
+          "phases": "設計 実装 試験 リリース",
+          "environment": "Python (FastAPI)、PostgreSQL、React、TypeScript、Playwright、AWS、Docker",
+          "member_role": "フルスタックエンジニア"
+        }
+      ]
+    },
+    {
+      "company_en": "Softem",
+      "company_ja": "株式会社ソフテム",
+      "title_en": "Full-stack Engineer and Sub-leader",
+      "title_ja": "フルスタックエンジニア、サブリーダー",
+      "official_en": "",
+      "official_ja": "",
+      "place_en": "Kanagawa, Japan",
+      "place_ja": "神奈川",
+      "mode": "hybrid",
+      "start_month": "2024-07",
+      "end_month": "2026-05",
+      "visible": true,
+      "logo": "softem",
+      "stack": [
+        "java",
+        "spring",
+        "struts",
+        "jenkins",
+        "python",
+        "svn"
+      ],
+      "highlights_en": [
+        "Moved an undocumented child consultation system from Struts to Spring Boot on Java 17 and 21",
+        "Maintained a police detention system",
+        "Worked on older systems in Java 8 and 11",
+        "Became sub-leader, leading modules and setting their man-days",
+        "Tuned SQL and wrote Python scripts for data migrations",
+        "Automated builds with Jenkins"
+      ],
+      "highlights_ja": [
+        "ドキュメントのない児童相談システムを、StrutsからJava 17・21のSpring Bootへ移行",
+        "留置管理システムを保守",
+        "Java 8・11の既存システムを担当",
+        "サブリーダーとして、モジュールのリードと工数決定を担当",
+        "SQLを改善し、Pythonでデータ移行スクリプトを作成",
+        "Jenkinsでビルドを自動化"
+      ],
+      "cv_bullets_en": [
+        "Migrated an undocumented child consultation system used by several prefectures from Struts to Spring Boot (Java 17 and 21), reverse-engineering its business rules from the code",
+        "Became sub-leader within three months of joining; led modules, turned Japanese requirements into tasks and estimated man-days",
+        "Built a core report service reused across the whole application, and accounting modules from scratch",
+        "Improved query performance and readability by rewriting legacy SQL with views and materialized views",
+        "Automated WAR builds with Jenkins pipelines and production data migrations with Python scripts",
+        "Maintained a police detention system and older Java 8 and 11 systems"
+      ],
+      "cv_summary_ja": "公共機関向けJavaシステムの移行と保守。入社3か月以内にサブリーダー",
+      "business_ja": "企業・公共機関向けのシステム開発",
+      "projects": [
+        {
+          "from_month": "2024-08",
+          "to_month": "2026-05",
+          "title": "児童相談システムの移行と機能開発（複数の都道府県で利用）",
+          "items": [
+            "ドキュメントのないStrutsのシステムを、コードから業務ルールを解析してSpring Boot（Java 17・21）へ移行",
+            "アプリ全体で再利用できる帳票サービスと、会計モジュールをゼロから開発",
+            "要件に沿って画面の処理フローとDBスキーマを設計・実装",
+            "日本語の要件をタスクに分解して工数を見積もり。会議では通訳も担当"
+          ],
+          "phases": "設計 実装 試験 移行",
+          "environment": "Java 8・17・21、Spring Boot、Struts、SQL、SVN",
+          "member_role": "サブリーダー（2024年9月〜）"
+        },
+        {
+          "from_month": "2024-07",
+          "to_month": "2026-05",
+          "title": "その他の担当業務",
+          "items": [
+            "警察の留置管理システムと、Java 8・11の既存システムの保守",
+            "ビューとマテリアライズドビューでSQLを書き直し、可読性とクエリ性能を改善",
+            "JenkinsパイプラインでWARのビルドを、Pythonスクリプトで本番データ移行を自動化"
+          ],
+          "phases": "実装 保守",
+          "environment": "Java 8・11、SQL、Jenkins、Python",
+          "member_role": "フルスタックエンジニア"
+        }
+      ]
+    },
+    {
+      "company_en": "Blipcom",
+      "company_ja": "Blipcom",
+      "title_en": "Backend Developer",
+      "title_ja": "バックエンド開発者",
+      "official_en": "",
+      "official_ja": "",
+      "place_en": "Jakarta, Indonesia",
+      "place_ja": "ジャカルタ",
+      "mode": "remote",
+      "start_month": "2022-06",
+      "end_month": "2024-05",
+      "visible": true,
+      "logo": "blipcom",
+      "stack": [
+        "python",
+        "flask",
+        "php",
+        "laravel",
+        "mongo",
+        "js",
+        "jquery"
+      ],
+      "highlights_en": [
+        "Added OTP sign-in, QRIS payments and transaction reports to a bank's merchant platform",
+        "Restructured a cargo platform's Laravel code and added accounting",
+        "Integrated Privy e-signature and an ID verification service",
+        "Designed APIs with the Android, iOS and frontend teams"
+      ],
+      "highlights_ja": [
+        "銀行の加盟店プラットフォームに、OTPログイン、QRIS決済、取引レポートを追加",
+        "物流プラットフォームのLaravelコードを整理し、会計機能を追加",
+        "Privyの電子署名と本人確認サービスを連携",
+        "Android、iOS、フロントエンドの各チームとAPIを設計"
+      ],
+      "cv_bullets_en": [
+        "Added OTP sign-in, static QRIS payments and weekly, monthly and yearly transaction reports to a bank's merchant platform across its mobile app, admin web and merchant web",
+        "Restructured a freight company's legacy Laravel codebase for readability and maintainability, then added accounting and role-based menus",
+        "Integrated Privy e-signature and an ID verification service into core platform workflows",
+        "Designed APIs with the Android, iOS and frontend teams"
+      ],
+      "cv_summary_ja": "銀行の加盟店向けプラットフォームと、物流会社の業務システムのバックエンドを開発",
+      "business_ja": "企業向けITサービス（マネージドサービス、ITコンサルティング）",
+      "projects": [
+        {
+          "from_month": "2023-02",
+          "to_month": "2024-05",
+          "title": "物流会社の業務システムの改修",
+          "items": [
+            "Laravelの既存コードを、読みやすく保守しやすい形に再構成",
+            "会計機能とロール別メニューを追加",
+            "Eloquentでクエリを改善し、バリデーションを強化"
+          ],
+          "phases": "設計 実装",
+          "environment": "PHP (Laravel)、JavaScript、jQuery",
+          "member_role": "バックエンド開発者"
+        },
+        {
+          "from_month": "2022-07",
+          "to_month": "2023-07",
+          "title": "銀行の加盟店向けプラットフォーム（モバイルアプリ、管理画面、加盟店画面）",
+          "items": [
+            "ログインと会員登録にOTP認証を追加し、パスワードと入力内容のチェックを強化",
+            "週次・月次・年次の取引レポート画面と、QRIS（静的QR）決済を追加",
+            "本人確認サービスのAPIを連携し、結果をレポートに整理"
+          ],
+          "phases": "実装 試験",
+          "environment": "Python (Flask)、MongoDB",
+          "member_role": "バックエンド開発者"
+        },
+        {
+          "from_month": "2022-06",
+          "to_month": "2024-05",
+          "title": "その他の担当業務",
+          "items": [
+            "Privy電子署名を業務フローに連携",
+            "Android、iOS、フロントエンドの各チームとAPIを設計"
+          ],
+          "phases": "設計 実装",
+          "environment": "Python、PHP",
+          "member_role": "バックエンド開発者"
+        }
+      ]
+    },
+    {
+      "company_en": "Tigernix",
+      "company_ja": "Tigernix",
+      "title_en": "Forward Deployed Engineer",
+      "title_ja": "フォワードデプロイドエンジニア",
+      "official_en": "Technical Consultant and Software Engineer",
+      "official_ja": "テクニカルコンサルタント兼ソフトウェアエンジニア",
+      "place_en": "Batam, Indonesia",
+      "place_ja": "バタム",
+      "mode": "",
+      "start_month": "2019-02",
+      "end_month": "2022-05",
+      "visible": true,
+      "logo": "tigernix",
+      "stack": [
+        "python",
+        "odoo",
+        "postgres",
+        "aws",
+        "grafana"
+      ],
+      "highlights_en": [
+        "Built ERP systems on Odoo for Singapore SMEs and organizations, with PayPal payments",
+        "Led the Toa Payoh Seu Teck Sean Tong project and mentored a new engineer",
+        "Built membership, certification and report modules for the Singapore Computer Society (SCS)",
+        "Maintained systems for ASPRI and Ngee Ann Academy",
+        "Worked with clients on requirements, estimates and live demos"
+      ],
+      "highlights_ja": [
+        "シンガポールの中小企業や団体向けに、PayPal決済に対応したERPシステムをOdooで開発",
+        "Toa Payoh Seu Teck Sean Tongの開発をリードし、新人エンジニアを指導",
+        "Singapore Computer Society（SCS）の会員、資格、レポート機能を開発",
+        "ASPRIとNgee Ann Academyのシステムを保守",
+        "顧客との要件定義、見積もり、ライブデモを担当"
+      ],
+      "cv_bullets_en": [
+        "Delivered ERP systems on Odoo for SMEs and organizations in Singapore, including PayPal payments",
+        "Led the Toa Payoh Seu Teck Sean Tong project: turned requirements into technical workflows, assigned tasks and mentored a new engineer",
+        "Built membership, certification and report modules for the Singapore Computer Society (SCS), then kept enhancing them through client change requests until 2022",
+        "Maintained and extended systems for ASPRI and Ngee Ann Academy",
+        "Worked directly with clients on requirements, man-day estimates and live demos"
+      ],
+      "cv_summary_ja": "シンガポールの中小企業や団体向けにERPシステムを構築。プロジェクトリーダーも経験",
+      "business_ja": "シンガポールを拠点とする企業向けソフトウェアの開発・提供",
+      "projects": [
+        {
+          "from_month": "2021-06",
+          "to_month": "2022-05",
+          "title": "Toa Payoh Seu Teck Sean Tong向けシステム（商品、会員、納骨堂、寄付、イベントなど）",
+          "items": [
+            "要件を技術的な処理フローに整理し、タスクの割り振りと工数見積もりを担当",
+            "新人エンジニアを指導",
+            "顧客との打ち合わせとデモを実施"
+          ],
+          "phases": "要件定義 設計 実装 リリース",
+          "environment": "Python、Odoo、PostgreSQL、AWS、Grafana",
+          "member_role": "プロジェクトリーダー兼バックエンドエンジニア"
+        },
+        {
+          "from_month": "2019-07",
+          "to_month": "2022-05",
+          "title": "シンガポールコンピュータ協会（SCS）向けシステム",
+          "items": [
+            "会員、認定、レポートの各モジュールを開発",
+            "リリース後は保守と、変更要望に応じた機能追加を担当"
+          ],
+          "phases": "要件定義 設計 実装 保守",
+          "environment": "Python、Odoo、PostgreSQL、AWS、Grafana",
+          "member_role": "開発・保守担当"
+        },
+        {
+          "from_month": "2019-04",
+          "to_month": "2021-12",
+          "title": "ASPRI、Ngee Ann Academy向け既存システムの保守",
+          "items": [
+            "変更要望に応じた機能追加と保守"
+          ],
+          "phases": "保守",
+          "environment": "Python、Odoo、PostgreSQL、AWS、Grafana",
+          "member_role": "保守担当"
+        },
+        {
+          "from_month": "2019-02",
+          "to_month": "2022-05",
+          "title": "その他の担当業務",
+          "items": [
+            "シンガポールの中小企業や団体向けに、OdooでERPシステムを構築し、PayPal決済を連携",
+            "AWS上のサーバーをGrafanaで監視し、運用"
+          ],
+          "phases": "設計 実装 運用",
+          "environment": "Python、Odoo、PostgreSQL、AWS、Grafana",
+          "member_role": "開発担当"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-08",
+      "kind": "role",
+      "title_en": "Started freelancing for DX Vision",
+      "title_ja": "DXビジョンでフリーランスとして参画",
+      "sub_en": "I build a dashboard where road office staff check the street trees an AI has flagged.",
+      "sub_ja": "AIが検出した街路樹を、道路管理事務所の職員が確認するためのダッシュボードを開発しています。"
+    },
+    {
+      "date": "2026-05",
+      "kind": "role",
+      "title_en": "Joined Terra Charge as a software engineer",
+      "title_ja": "Terra Chargeにソフトウェアエンジニアとして入社",
+      "sub_en": "I work across Terra Charge's EV charging service, from the APIs and charger protocols to payments and internal dashboards.",
+      "sub_ja": "Terra ChargeのEV充電サービスで、APIや充電器の通信プロトコルから決済、社内ダッシュボードまで幅広く担当しています。"
+    },
+    {
+      "date": "2024-09",
+      "kind": "promo",
+      "title_en": "Became sub-leader at Softem",
+      "title_ja": "ソフテムでサブリーダーに",
+      "sub_en": "I started leading some modules, working from Japanese requirements and setting the man-days.",
+      "sub_ja": "日本語の要件をもとに一部のモジュールをリードし、工数を決めるようになりました。"
+    },
+    {
+      "date": "2024-08",
+      "kind": "project",
+      "title_en": "Started moving a Struts app to Spring Boot",
+      "title_ja": "StrutsのアプリをSpring Bootへ移行開始",
+      "sub_en": "Several prefectures use this child consultation system, which had no documentation. I worked out its rules from the code and moved it to Spring Boot on Java 17 and 21.",
+      "sub_ja": "複数の都道府県で使われる児童相談システムで、ドキュメントがありませんでした。コードから業務ルールを読み解き、Java 17・21のSpring Bootへ移行しました。"
+    },
+    {
+      "date": "2024-07",
+      "kind": "move",
+      "title_en": "Moved to Japan and joined Softem",
+      "title_ja": "日本に移り、ソフテムに入社",
+      "sub_en": "In my first job in Japan, I did full-stack work on public-sector systems with an all-Japanese team.",
+      "sub_ja": "日本での最初の仕事で、日本語だけで働くチームの一員として、公共系システムのフルスタック開発を担当しました。"
+    },
+    {
+      "date": "2023-02",
+      "kind": "project",
+      "title_en": "Cleaned up a cargo platform's code",
+      "title_ja": "物流プラットフォームのコードを整理",
+      "sub_en": "A freight company's Laravel app had become hard to change. I restructured it, then added accounting and role-based menus.",
+      "sub_ja": "物流会社のLaravelアプリが変更しにくくなっていたため、構成を整理し、会計機能と権限別のメニューを追加しました。"
+    },
+    {
+      "date": "2022-07",
+      "kind": "project",
+      "title_en": "Built features for a bank's merchant app",
+      "title_ja": "銀行の加盟店アプリの機能を開発",
+      "sub_en": "Merchants use this app to take payments. I added OTP sign-in, QRIS payments and transaction reports.",
+      "sub_ja": "加盟店が決済の受け付けに使うアプリです。OTPログイン、QRIS決済、取引レポートを追加しました。"
+    },
+    {
+      "date": "2022-06",
+      "kind": "role",
+      "title_en": "Joined Blipcom as a backend developer",
+      "title_ja": "Blipcomにバックエンド開発者として入社",
+      "sub_en": "Blipcom builds software for other companies. I worked remotely with their Jakarta team, mostly in Python and PHP.",
+      "sub_ja": "Blipcomは他社向けにシステムを開発する会社です。ジャカルタのチームとリモートで、主にPythonとPHPの案件を担当しました。"
+    },
+    {
+      "date": "2022-04",
+      "kind": "learn",
+      "title_en": "Graduated in Information Systems",
+      "title_ja": "情報システム学の学士を取得",
+      "sub_en": "Bachelor's in Information Systems from Universitas Internasional Batam. I finished with a GPA of 3.74 while working at Tigernix.",
+      "sub_ja": "Universitas Internasional Batamで情報システム学の学士を取得。Tigernixで働きながら、GPA 3.74で卒業しました。"
+    },
+    {
+      "date": "2021-06",
+      "kind": "project",
+      "title_en": "Led the Toa Payoh Seu Teck Sean Tong project",
+      "title_ja": "Toa Payoh Seu Teck Sean Tongの開発をリード",
+      "sub_en": "The client wanted one system for members, donations and events. I led the build and mentored a new engineer.",
+      "sub_ja": "会員、寄付、イベントをひとつのシステムで管理したいという案件で、開発をリードし、新人エンジニアの指導も担当しました。"
+    },
+    {
+      "date": "2021",
+      "kind": "learn",
+      "title_en": "Earned a Microsoft database administration certificate",
+      "title_ja": "Microsoftのデータベース管理の資格を取得",
+      "sub_en": "Passed the Microsoft Technology Associate exam on database administration fundamentals.",
+      "sub_ja": "Microsoft Technology Associate（データベース管理の基礎）に合格しました。"
+    },
+    {
+      "date": "2020-12",
+      "kind": "project",
+      "title_en": "Took over Ngee Ann Academy's system",
+      "title_ja": "Ngee Ann Academyのシステムを引き継ぎ",
+      "sub_en": "I took over a live system, kept it running and made the changes users asked for.",
+      "sub_ja": "稼働中のシステムを引き継ぎ、運用しながら利用者の要望に合わせて改修しました。"
+    },
+    {
+      "date": "2019-07",
+      "kind": "project",
+      "title_en": "Started on the Singapore Computer Society system",
+      "title_ja": "Singapore Computer Societyのシステムを担当",
+      "sub_en": "I built their membership, certification and report modules, and kept improving them until 2022.",
+      "sub_ja": "会員、資格認定、レポートのモジュールを開発し、2022年まで改善を続けました。"
+    },
+    {
+      "date": "2019-04",
+      "kind": "project",
+      "title_en": "Took over ASPRI's system",
+      "title_ja": "ASPRIのシステムを引き継ぎ",
+      "sub_en": "I maintained the Association of Process Industry's system and made the changes their users asked for.",
+      "sub_ja": "Association of Process Industryの既存システムを保守し、利用者の要望に合わせて改修しました。"
+    },
+    {
+      "date": "2019",
+      "kind": "learn",
+      "title_en": "Earned the Scrum Fundamentals Certified credential",
+      "title_ja": "Scrum Fundamentals Certifiedの資格を取得",
+      "sub_en": "",
+      "sub_ja": ""
+    },
+    {
+      "date": "2019-02",
+      "kind": "role",
+      "title_en": "Started at Tigernix",
+      "title_ja": "Tigernixで勤務開始",
+      "sub_en": "Tigernix is a software company in Singapore. From Batam, I worked directly with their clients, from the first meeting to the finished system.",
+      "sub_ja": "Tigernixはシンガポールのソフトウェア会社です。バタムから顧客と直接やり取りし、最初の打ち合わせからシステムの完成までを担当しました。"
+    }
+  ],
+  "cards": [
+    {
+      "section": "services",
+      "position": 1,
+      "icon": "migrate",
+      "title_en": "Migrations",
+      "title_ja": "システム移行",
+      "text_en": "Old systems often hide business rules nobody wrote down. I find them in the code, then plan the move in steps, each with a man-day estimate.",
+      "text_ja": "古いシステムには、文書にない業務ルールが隠れていることがよくあります。コードからそれを見つけ、工数見積もり付きの段階的な移行計画を立てます。"
+    },
+    {
+      "section": "services",
+      "position": 2,
+      "icon": "code",
+      "title_en": "Cleaning up vibe-coded apps",
+      "title_ja": "バイブコーディングで作ったアプリの立て直し",
+      "text_en": "AI-built apps often work but are hard to change safely. I add tests, remove dead code and restructure the rest, so your team can keep building.",
+      "text_ja": "AIで作ったアプリは、動いても安全に変更しにくいことがよくあります。テストを足し、不要なコードを消し、残りを整理して、開発を続けられる状態にします。"
+    },
+    {
+      "section": "services",
+      "position": 3,
+      "icon": "api",
+      "title_en": "Third-party APIs and payment integrations",
+      "title_ja": "外部APIと決済連携",
+      "text_en": "I connect apps to payment gateways, e-signature and ID verification services, working from an agreed spec and delivering tests with each one.",
+      "text_ja": "アプリを決済ゲートウェイ、電子署名、本人確認などの外部サービスとつなぎます。合意した仕様にもとづき、テスト付きで納品します。"
+    },
+    {
+      "section": "services",
+      "position": 4,
+      "icon": "globe",
+      "title_en": "Web applications",
+      "title_ja": "Webアプリケーション",
+      "text_en": "I build complete web applications, from the database to the screens, in Python or Go and React or Svelte.",
+      "text_ja": "データベースから画面まで、Webアプリケーション全体をPythonやGo、ReactやSvelteで開発します。"
+    },
+    {
+      "section": "services",
+      "position": 5,
+      "icon": "cloud",
+      "title_en": "Cloud deployments",
+      "title_ja": "クラウドへのデプロイ",
+      "text_en": "I set up AWS infrastructure as code, containers and CI/CD pipelines, so releases need no manual steps.",
+      "text_ja": "AWSのインフラをコードで管理し、コンテナとCI/CDのパイプラインを整えて、手作業なしでリリースできるようにします。"
+    },
+    {
+      "section": "services",
+      "position": 6,
+      "icon": "chat",
+      "title_en": "Working between Japanese and English",
+      "title_ja": "日本語と英語での仕事",
+      "text_en": "I work in Japanese with Japanese clients and teams, and in English with international teams. I turn Japanese requirements into tasks and estimates.",
+      "text_ja": "日本の顧客やチームとは日本語で、海外のチームとは英語で仕事をします。日本語の要件を、タスクと見積もりに落とし込みます。"
+    },
+    {
+      "section": "services",
+      "position": 7,
+      "icon": "people",
+      "title_en": "Tools for operations teams",
+      "title_ja": "運用チーム向けのツール",
+      "text_en": "I build internal dashboards that let operations teams look up records, trace problems and review results.",
+      "text_ja": "運用チームが記録を調べ、問題を追い、結果を確認できる社内ダッシュボードを作ります。"
+    },
+    {
+      "section": "problems",
+      "position": 1,
+      "icon": "card",
+      "title_en": "Payments",
+      "title_ja": "決済",
+      "text_en": "I've built card, QR and charging-card payments for EV charging, with per-kWh pricing. I've also added QRIS payments to a bank's merchant platform and PayPal to ERP systems.",
+      "text_ja": "EV充電向けに、カード、QRコード、充電カードでの決済とkWh単位の料金体系を作りました。銀行の加盟店プラットフォームへのQRIS決済や、ERPシステムへのPayPal決済も追加しました。"
+    },
+    {
+      "section": "problems",
+      "position": 2,
+      "icon": "bolt",
+      "title_en": "EV chargers",
+      "title_ja": "EV充電器",
+      "text_en": "Chargers use different protocols. I built card-touch charging with e-Mobility Power that works across them, and the backend APIs for the charging app.",
+      "text_ja": "充電器は通信プロトコルがそれぞれ異なります。プロトコルをまたいで使えるe-Mobility Powerのカードタッチ充電と、充電アプリのバックエンドAPIを作りました。"
+    },
+    {
+      "section": "problems",
+      "position": 3,
+      "icon": "db",
+      "title_en": "Dashboards",
+      "title_ja": "ダッシュボード",
+      "text_en": "I've built an operations dashboard to monitor and manage chargers, a review dashboard for AI results, and transaction reports for a bank's merchants.",
+      "text_ja": "充電器を監視・管理する運用ダッシュボード、AIの検出結果を確認するダッシュボード、銀行の加盟店向けの取引レポートを開発しました。"
+    },
+    {
+      "section": "problems",
+      "position": 4,
+      "icon": "migrate",
+      "title_en": "Migrations and cleanups",
+      "title_ja": "移行とコードの整理",
+      "text_en": "I moved an undocumented child consultation system from Struts to Spring Boot, working out its rules from the code. I also restructured a Laravel app that had become hard to change.",
+      "text_ja": "ドキュメントのない児童相談システムを、コードから業務ルールを読み解いてStrutsからSpring Bootへ移行しました。変更しにくくなっていたLaravelアプリの整理も行いました。"
+    },
+    {
+      "section": "problems",
+      "position": 5,
+      "icon": "calc",
+      "title_en": "ERP systems",
+      "title_ja": "ERPシステム",
+      "text_en": "Singapore SMEs and organizations needed ERP systems that fit how they work. I built them on Odoo, working with each client directly from the first meeting to the finished system.",
+      "text_ja": "シンガポールの中小企業や団体には、自分たちの業務に合ったERPシステムが必要でした。Odooで開発し、最初の打ち合わせからシステムの完成まで、各顧客と直接やり取りしました。"
+    },
+    {
+      "section": "problems",
+      "position": 6,
+      "icon": "shield",
+      "title_en": "Sign-in and verification",
+      "title_ja": "ログインと本人確認",
+      "text_en": "I reworked sign-in with OTP for a bank's merchant platform, and integrated e-signature and ID verification services.",
+      "text_ja": "銀行の加盟店プラットフォームのログインをOTP付きに改修し、電子署名や本人確認のサービスを連携しました。"
+    },
+    {
+      "section": "how_i_work",
+      "position": 1,
+      "icon": "people",
+      "title_en": "Leading a team",
+      "title_ja": "チームのリード",
+      "text_en": "I lead modules and small projects. I split the work into tasks, set the effort for each and mentor newer engineers.",
+      "text_ja": "モジュールや小規模なプロジェクトをリードします。作業をタスクに分け、それぞれの工数を決め、若手エンジニアの指導もします。"
+    },
+    {
+      "section": "how_i_work",
+      "position": 2,
+      "icon": "cal",
+      "title_en": "Planning and estimating",
+      "title_ja": "計画と見積もり",
+      "text_en": "I turn requirements, including Japanese ones, into tasks and effort estimates, and work within the team's own process.",
+      "text_ja": "日本語のものも含めて要件をタスクと工数見積もりに落とし込み、チームの進め方に合わせて進めます。"
+    },
+    {
+      "section": "how_i_work",
+      "position": 3,
+      "icon": "chat",
+      "title_en": "Working with clients",
+      "title_ja": "顧客とのやり取り",
+      "text_en": "I work with clients directly, from the first meeting to the finished system. I gather requirements, give estimates and show progress in demos.",
+      "text_ja": "最初の打ち合わせからシステムの完成まで、顧客と直接やり取りします。要件を聞き取り、見積もりを出し、デモで進捗を見せます。"
+    },
+    {
+      "section": "how_i_work",
+      "position": 4,
+      "icon": "api",
+      "title_en": "Communicating across teams",
+      "title_ja": "チームをまたいだコミュニケーション",
+      "text_en": "I explain technical problems to support teams in plain terms, and write RCA and release reports.",
+      "text_ja": "技術的な問題をサポートチームにわかりやすく説明し、RCAレポートやリリースレポートを書きます。"
+    },
+    {
+      "section": "how_i_work",
+      "position": 5,
+      "icon": "briefcase",
+      "title_en": "Understanding the business",
+      "title_ja": "業務の理解",
+      "text_en": "Before I build, I learn how the business works, including the rules nobody wrote down.",
+      "text_ja": "作る前に、文書になっていないルールも含めて、業務の流れを理解します。"
+    },
+    {
+      "section": "how_i_work",
+      "position": 6,
+      "icon": "check",
+      "title_en": "Designing and testing APIs",
+      "title_ja": "APIの設計とテスト",
+      "text_en": "I design APIs with the teams that use them, and back each one with tests, from unit to end-to-end.",
+      "text_ja": "APIは使うチームと一緒に設計し、ユニットテストからエンドツーエンドテストまで用意します。"
+    }
+  ],
+  "skill_groups": [
+    {
+      "position": 1,
+      "span": 2,
+      "icon": "code",
+      "name_en": "Backend",
+      "name_ja": "バックエンド",
+      "sets": [
+        {
+          "label_en": "Languages",
+          "label_ja": "言語",
+          "tools": [
+            "python",
+            "go",
+            "java",
+            "php",
+            "ts",
+            "js"
+          ]
+        },
+        {
+          "label_en": "Frameworks and libraries",
+          "label_ja": "フレームワークとライブラリ",
+          "tools": [
+            "fastapi",
+            "spring",
+            "flask",
+            "django",
+            "laravel",
+            "struts",
+            "sqlalchemy"
+          ]
+        },
+        {
+          "label_en": "Testing",
+          "label_ja": "テスト",
+          "tools": [
+            "pytest",
+            "unittestmock",
+            "moto",
+            "gotest",
+            "sqlmock",
+            "junit",
+            "mockito",
+            "playwright"
+          ]
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "span": 1,
+      "icon": "db",
+      "name_en": "Databases",
+      "name_ja": "データベース",
+      "sets": [
+        {
+          "label_en": "SQL",
+          "label_ja": "SQL",
+          "tools": [
+            "postgres",
+            "mssql"
+          ]
+        },
+        {
+          "label_en": "NoSQL",
+          "label_ja": "NoSQL",
+          "tools": [
+            "mongo",
+            "dynamo",
+            "redis"
+          ]
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "span": 1,
+      "icon": "globe",
+      "name_en": "Frontend",
+      "name_ja": "フロントエンド",
+      "sets": [
+        {
+          "label_en": "Frameworks",
+          "label_ja": "フレームワーク",
+          "tools": [
+            "react",
+            "svelte",
+            "jquery"
+          ]
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "span": 2,
+      "icon": "cloud",
+      "name_en": "Cloud and delivery",
+      "name_ja": "クラウドとデリバリー",
+      "sets": [
+        {
+          "label_en": "AWS",
+          "label_ja": "AWS",
+          "tools": [
+            "lambda",
+            "apigw",
+            "sqs",
+            "cdk"
+          ]
+        },
+        {
+          "label_en": "CI/CD and containers",
+          "label_ja": "CI/CDとコンテナ",
+          "tools": [
+            "docker",
+            "jenkins",
+            "ghactions"
+          ]
+        },
+        {
+          "label_en": "Monitoring",
+          "label_ja": "監視",
+          "tools": [
+            "grafana",
+            "cloudwatch"
+          ]
+        },
+        {
+          "label_en": "Version control",
+          "label_ja": "バージョン管理",
+          "tools": [
+            "github",
+            "svn"
+          ]
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "span": 2,
+      "icon": "api",
+      "name_en": "Third-party API integrations",
+      "name_ja": "外部API連携",
+      "sets": [
+        {
+          "label_en": "Payments",
+          "label_ja": "決済",
+          "tools": [
+            "gmo",
+            "elepay",
+            "emp",
+            "qris",
+            "paypal"
+          ]
+        },
+        {
+          "label_en": "ID verification and e-signature",
+          "label_ja": "本人確認と電子署名",
+          "tools": [
+            "ktp",
+            "privy"
+          ]
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "span": 1,
+      "icon": "bulb",
+      "name_en": "Domain knowledge",
+      "name_ja": "業務知識",
+      "sets": [
+        {
+          "label_en": "EV charging",
+          "label_ja": "EV充電",
+          "tools": [
+            "ocpp",
+            "cardtouch"
+          ]
+        },
+        {
+          "label_en": "ERP and accounting",
+          "label_ja": "ERPと会計",
+          "tools": [
+            "odoo",
+            "acct"
+          ]
+        }
+      ]
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Scrum Fundamentals Certified",
+      "issuer": "Quint",
+      "year": 2019
+    },
+    {
+      "name": "Microsoft Technology Associate: Database Administration Fundamentals",
+      "issuer": "Microsoft",
+      "year": 2021
+    }
+  ],
+  "profile": {
+    "languages": [
+      {
+        "code": "id",
+        "hello": "Halo",
+        "name_en": "Indonesian",
+        "name_ja": "インドネシア語",
+        "level_en": "Native",
+        "level_ja": "ネイティブ",
+        "score": 5
+      },
+      {
+        "code": "en",
+        "hello": "Hello",
+        "name_en": "English",
+        "name_ja": "英語",
+        "level_en": "Full professional",
+        "level_ja": "ビジネス上級",
+        "score": 4
+      },
+      {
+        "code": "ja",
+        "hello": "こんにちは",
+        "name_en": "Japanese",
+        "name_ja": "日本語",
+        "level_en": "Professional working",
+        "level_ja": "ビジネス会話",
+        "score": 3
+      }
+    ],
+    "degree_name_en": "BSc Information Systems",
+    "degree_name_ja": "情報システム学 学士",
+    "school": "Universitas Internasional Batam",
+    "degree_years_en": "2018 to 2022",
+    "degree_years_ja": "2018年〜2022年",
+    "gpa": "3.74",
+    "cv_summary_en": "Software engineer with {years}+ years in backend and full-stack development. Builds EV charging APIs and payment integrations at Terra Charge in Tokyo. Previously migrated legacy Java systems for public-sector clients in Japan and delivered ERP systems for organizations in Singapore. Works in English, Japanese and Indonesian.",
+    "cv_skill_lines_en": [
+      {
+        "label": "Languages",
+        "tools": [
+          "python",
+          "go",
+          "java",
+          "php",
+          "ts",
+          "js"
+        ],
+        "text": ""
+      },
+      {
+        "label": "Frameworks",
+        "tools": [
+          "fastapi",
+          "spring",
+          "flask",
+          "django",
+          "laravel",
+          "struts",
+          "sqlalchemy",
+          "odoo",
+          "react",
+          "svelte",
+          "jquery"
+        ],
+        "text": ""
+      },
+      {
+        "label": "Testing",
+        "tools": [
+          "pytest",
+          "unittestmock",
+          "moto",
+          "gotest",
+          "sqlmock",
+          "junit",
+          "mockito",
+          "playwright"
+        ],
+        "text": ""
+      },
+      {
+        "label": "Databases",
+        "tools": [
+          "postgres",
+          "mssql",
+          "mongo",
+          "dynamo",
+          "redis"
+        ],
+        "text": ""
+      },
+      {
+        "label": "Cloud and DevOps",
+        "tools": [
+          "lambda",
+          "apigw",
+          "sqs",
+          "cdk",
+          "cloudwatch",
+          "docker",
+          "jenkins",
+          "ghactions",
+          "grafana",
+          "github",
+          "svn"
+        ],
+        "text": ""
+      },
+      {
+        "label": "Payments and integrations",
+        "tools": [
+          "gmo",
+          "elepay",
+          "emp",
+          "qris",
+          "paypal",
+          "privy",
+          "ktp"
+        ],
+        "text": ""
+      },
+      {
+        "label": "Domain knowledge",
+        "tools": [],
+        "text": "EV charging (charger protocols, card-touch charging, payments), ERP (Odoo, accounting modules)"
+      }
+    ],
+    "strengths_ja": [
+      "要件定義書をもとにした設計から、実装、テスト、AWSへのデプロイまでの一貫した開発",
+      "ドキュメントのないレガシーシステムの解析と移行（StrutsからSpring Boot、Java 8〜21）",
+      "決済サービスの導入（GMOペイメントゲートウェイ、elepay、e-Mobility Power、PayPal、QRIS）",
+      "リーダーとしてのタスク分解、工数見積もり、新人エンジニアの指導",
+      "日本語・英語・インドネシア語での顧客、チームとのやり取り"
+    ],
+    "skill_levels_ja": [
+      {
+        "group": "言語",
+        "rows": [
+          {
+            "tool": "python",
+            "level": "APIの設計から実装、テストまで対応（FastAPI、Flask、Odoo）"
+          },
+          {
+            "tool": "java",
+            "level": "StrutsからSpring Bootへの移行、画面とDBの設計から実装まで対応"
+          },
+          {
+            "tool": "php",
+            "level": "既存アプリの再構成と機能追加（Laravel）"
+          },
+          {
+            "tool": "js",
+            "level": "画面の実装（jQuery）"
+          },
+          {
+            "tool": "go",
+            "level": "決済連携の実装"
+          },
+          {
+            "tool": "ts",
+            "level": "画面の実装（React）"
+          }
+        ]
+      },
+      {
+        "group": "DB",
+        "rows": [
+          {
+            "tool": "postgres",
+            "level": "スキーマ設計から実装まで対応"
+          },
+          {
+            "tool": "mongo",
+            "level": "クエリの改善"
+          },
+          {
+            "tool": "dynamo",
+            "level": "APIの実装で使用"
+          }
+        ]
+      },
+      {
+        "group": "クラウド・ツール",
+        "rows": [
+          {
+            "tool": "aws",
+            "level": "デプロイと運用"
+          },
+          {
+            "tool": "grafana",
+            "level": "サーバーの監視"
+          },
+          {
+            "tool": "jenkins",
+            "level": "WARビルドを自動化するパイプラインの構築"
+          },
+          {
+            "tool": "docker",
+            "level": "コンテナでの開発とデプロイ"
+          }
+        ]
+      }
+    ],
+    "self_pr_ja": [
+      {
+        "heading": "要件から本番まで担当できます",
+        "text": "要件定義書をもとにした設計から、実装、テスト、AWSへのデプロイまで対応しています。"
+      },
+      {
+        "heading": "レガシーシステムを読み解けます",
+        "text": "ドキュメントのないStrutsのシステムを、コードから業務ルールを解析してSpring Bootへ移行しました。"
+      },
+      {
+        "heading": "3言語で橋渡しができます",
+        "text": "日本語の要件をタスクに落とし込み、会議では通訳も務めました。シンガポールの顧客とは、英語で要件定義からデモまで対応しました。"
+      }
+    ]
+  }
+}
